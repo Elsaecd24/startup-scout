@@ -1,0 +1,13 @@
+# secrets
+.env
+.streamlit/secrets.toml
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+# outputs (keep evaluation reports, not the raw results)
+results/
+runs/**/results.jsonl

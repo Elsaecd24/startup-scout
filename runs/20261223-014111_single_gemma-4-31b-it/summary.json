@@ -1,0 +1,19 @@
+{
+  "mode": "single",
+  "model": "gemma-4-31b-it",
+  "companies": 15,
+  "errors": 1,
+  "labeled_companies": 15,
+  "entity_accuracy": 0.933,
+  "grounding_rate": 0.921,
+  "ungrounded_per_company": 1.2,
+  "founders_precision": 0.923,
+  "founders_recall": 0.658,
+  "founding_year_ok": 0.917,
+  "coverage": 0.733,
+  "api_calls_per_company": 13.333,
+  "input_tokens_per_company": 48496.867,
+  "output_tokens_per_company": 4487.267,
+  "seconds_per_company": 517.783,
+  "est_cost_usd_per_company": null
+}

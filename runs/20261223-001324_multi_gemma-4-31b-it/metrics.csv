@@ -1,0 +1,16 @@
+name,error,pages_read,predicted_siren,true_siren,entity_correct,confidence,claims,grounded,ungrounded_claims,grounding_rate,coverage,founders_precision,founders_recall,founding_year_ok,api_calls,llm_calls,input_tokens,output_tokens,seconds,estimated_cost_usd,retries
+Pasqal,,7,849441522,849441522,True,high,20,19,1,0.95,0.846,1.0,0.2,True,19,19,14489,3162,525.58,,12
+Alice & Bob,,0,881729156,881729156,True,high,0,0,0,,0.0,,0.0,,5,5,4562,1561,232.61,,0
+Quandela,,8,830721098,830721098,True,high,25,24,1,0.96,0.923,,0.0,True,11,11,15313,4405,261.17,,4
+Mistral AI,"GoogleRateLimitError: Error calling model 'gemma-4-31b-it' (RESOURCE_EXHAUSTED): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 16000, model: gemma-4-31b, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 32.834234238s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemma-4-31b', 'location': 'global'}, 'quotaValue': '16000'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '32s'}]}}",8,,952418325,False,,0,0,0,,0.0,,0.0,,12,12,5831,520,362.55,,6
+H Company,,8,927528471,927528471,True,high,23,20,3,0.87,0.769,,0.0,True,13,13,15374,3963,428.89,,5
+Dust,,8,981610884,949205314,False,medium,28,28,0,1.0,0.538,1.0,1.0,,14,14,27280,4711,543.09,,3
+Photoroom,,8,853059384,853059384,True,high,10,10,0,1.0,0.615,,0.0,,11,11,17125,2604,244.23,,4
+Nabla,,8,838878155,838878155,True,high,25,25,0,1.0,0.769,1.0,1.0,,13,13,13216,3597,303.94,,6
+Owkin,,8,822393591,822393591,True,high,28,25,3,0.893,0.923,1.0,1.0,True,11,11,16106,4188,310.08,,4
+Alan,,8,818353070,818353070,True,high,15,15,0,1.0,0.846,1.0,1.0,True,8,8,18475,3172,293.36,,1
+Qonto,,8,819489626,819489626,True,high,8,8,0,1.0,0.538,1.0,1.0,True,10,10,18411,2676,323.17,,3
+Pennylane,,8,880265921,880265921,True,high,31,31,0,1.0,0.846,1.0,1.0,True,10,10,19507,4673,268.08,,3
+Agicap,,8,823248703,823248703,True,high,18,18,0,1.0,0.923,1.0,0.667,True,7,7,18426,3674,199.17,,0
+Spendesk,,8,821893286,821893286,True,high,13,13,0,1.0,0.462,,0.0,,9,9,18622,3150,293.06,,1
+Swile,,8,824012173,824012173,True,high,18,18,0,1.0,0.846,1.0,1.0,False,7,7,13741,3581,167.44,,0
